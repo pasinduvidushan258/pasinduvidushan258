@@ -76,3 +76,28 @@
 </p>
 
 <hr>
+
+
+<!-- Auto-Updating GitHub Analytics -->
+<h2>📊 GitHub Analytics</h2>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="./assets/stats.svg" alt="Stats" width="100%" /></td>
+    <td width="50%" align="center"><img src="./assets/languages.svg" alt="Top Languages by Repo" width="100%" /></td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="./assets/streak.svg" alt="Streak" width="80%" />
+</div>
+
+<div align="center">
+  <img src="./assets/contribution-graph.svg" alt="Contribution Graph" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=pasinduvidushan258&style=flat-square" alt="visitors" />
+</div>
+
+<hr>
