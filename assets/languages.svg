@@ -2,19 +2,19 @@
   <rect width="540" height="240" rx="12" fill="#14141f" stroke="#262638"/>
   <text x="28" y="44" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Top Languages (All Repos)</text>
   <rect x="28" y="70" width="16" height="16" fill="#4F5D95"/>
-      <text x="54" y="84" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">PHP (46.7%)</text>
+      <text x="54" y="84" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">PHP (45.8%)</text>
   <rect x="28" y="102" width="16" height="16" fill="#b07219"/>
-      <text x="54" y="116" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Java (18.0%)</text>
+      <text x="54" y="116" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Java (18.8%)</text>
   <rect x="28" y="134" width="16" height="16" fill="#3572A5"/>
-      <text x="54" y="148" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Python (16.2%)</text>
+      <text x="54" y="148" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Python (15.9%)</text>
   <rect x="28" y="166" width="16" height="16" fill="#f1e05a"/>
-      <text x="54" y="180" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">JavaScript (9.7%)</text>
+      <text x="54" y="180" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">JavaScript (10.4%)</text>
   <rect x="28" y="198" width="16" height="16" fill="#663399"/>
-      <text x="54" y="212" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">CSS (9.3%)</text>
+      <text x="54" y="212" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">CSS (9.2%)</text>
   <circle cx="415" cy="132" r="56" fill="none" stroke="#262638" stroke-width="26"/>
-  <circle cx="415" cy="132" r="56" fill="none" stroke="#4F5D95" stroke-width="26" stroke-dasharray="164.39251205324626 351.85837720205683" stroke-dashoffset="0" transform="rotate(-90 415 132)"/>
-  <circle cx="415" cy="132" r="56" fill="none" stroke="#b07219" stroke-width="26" stroke-dasharray="63.385952302356834 351.85837720205683" stroke-dashoffset="-164.39251205324626" transform="rotate(-90 415 132)"/>
-  <circle cx="415" cy="132" r="56" fill="none" stroke="#3572A5" stroke-width="26" stroke-dasharray="57.13913157541182 351.85837720205683" stroke-dashoffset="-227.7784643556031" transform="rotate(-90 415 132)"/>
-  <circle cx="415" cy="132" r="56" fill="none" stroke="#f1e05a" stroke-width="26" stroke-dasharray="34.09172393442674 351.85837720205683" stroke-dashoffset="-284.9175959310149" transform="rotate(-90 415 132)"/>
-  <circle cx="415" cy="132" r="56" fill="none" stroke="#663399" stroke-width="26" stroke-dasharray="32.84905733661516 351.85837720205683" stroke-dashoffset="-319.0093198654416" transform="rotate(-90 415 132)"/>
+  <circle cx="415" cy="132" r="56" fill="none" stroke="#4F5D95" stroke-width="26" stroke-dasharray="161.10198894850456 351.85837720205683" stroke-dashoffset="0" transform="rotate(-90 415 132)"/>
+  <circle cx="415" cy="132" r="56" fill="none" stroke="#b07219" stroke-width="26" stroke-dasharray="65.99897347960663 351.85837720205683" stroke-dashoffset="-161.10198894850456" transform="rotate(-90 415 132)"/>
+  <circle cx="415" cy="132" r="56" fill="none" stroke="#3572A5" stroke-width="26" stroke-dasharray="55.995419916739245 351.85837720205683" stroke-dashoffset="-227.1009624281112" transform="rotate(-90 415 132)"/>
+  <circle cx="415" cy="132" r="56" fill="none" stroke="#f1e05a" stroke-width="26" stroke-dasharray="36.49787004789745 351.85837720205683" stroke-dashoffset="-283.09638234485044" transform="rotate(-90 415 132)"/>
+  <circle cx="415" cy="132" r="56" fill="none" stroke="#663399" stroke-width="26" stroke-dasharray="32.26412480930896 351.85837720205683" stroke-dashoffset="-319.5942523927479" transform="rotate(-90 415 132)"/>
 </svg>
